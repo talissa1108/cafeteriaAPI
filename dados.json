@@ -1,0 +1,21 @@
+{
+    "produto1": {
+      "nome": "Café Expresso",
+      "preco": 5.00,
+      "imagem": "cafe-expresso.jpg",
+      "descricao": "Um café intenso e encorpado, perfeito para começar o dia."
+    },
+    "produto2": {
+      "nome": "Cappuccino",
+      "preco": 8.50,
+      "imagem": "cappuccino.jpg",
+      "descricao": "Espuma cremosa com toque de canela, sabor suave e marcante."
+    },
+    "produto3": {
+      "nome": "Latte",
+      "preco": 9.00,
+      "imagem": "latte.jpg",
+      "descricao": "Café com bastante leite vaporizado, ideal para os amantes de bebidas suaves."
+    }
+  }
+  

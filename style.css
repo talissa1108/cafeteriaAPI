@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6f0; /* fundo clarinho */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: center;
+  }
+  
+  h1 {
+    background-color: #6f4e37; /* marrom café */
+    color: white;
+    padding: 20px;
+    margin: 0;
+  }
+  
+  .produto {
+    margin: 30px 0;
+  }
+  
+  .produto img {
+    width: 200px;
+    border-radius: 8px;
+  }
+  
+  .produto h2 {
+    margin: 10px 0 5px 0;
+  }
+  
+  .produto p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
+  .preco {
+    font-weight: bold;
+    color: #6f4e37;
+    margin-top: 8px;
+  }
+  
+  button {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #4a3324;
+  }
+  
